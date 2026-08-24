@@ -1,0 +1,27 @@
+[
+  {
+    "comida" : "Fejoada",
+    "origem": "Brasil",
+    "imagem": "https://tse2.mm.bing.net/th/id/OIP.GFUwoB2LNSNdd92BVQKs7QHaEJ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "comida" : "Fondue",
+    "origem": "Suíça",
+    "imagem":"https://th.bing.com/th/id/OIP.NkSjlSDxLq1X69OHB7g-zwHaEo?w=274&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+  },
+  {
+    "comida" : "Goulash",
+    "origem": "Hungria",
+    "imagem": "https://th.bing.com/th/id/OIP.vSHxOWIlj6CZjdlSizgs3AHaLH?w=184&h=276&c=7&r=0&o=7&pid=1.7&rm=3"
+  },
+  {
+    "comida" : "Ceviche",
+    "origem": "Peru",
+    "imagem": "https://th.bing.com/th/id/OIP.G72PVVpiQjBoUb-eMJnJMwHaJ4?w=184&h=245&c=7&r=0&o=7&pid=1.7&rm=3"
+  },
+  {
+    "comida" : "Moussaka",
+    "origem": "Grécia",
+    "imagem": "https://th.bing.com/th/id/OIP.1vzHLCTl30bp8COappywAQHaHa?w=199&h=199&c=7&r=0&o=7&pid=1.7&rm=3"
+  }
+]
